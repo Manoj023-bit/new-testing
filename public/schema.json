@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Mitgub",
+  "image": "https://mitgub.com/logo.png",
+  "description": "Professional web design and development agency specializing in custom animated websites.",
+  "telephone": "+91-7387792023",
+  "email": "hr@mitgub.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sangamner, Kolhewadi",
+    "addressLocality": "Sangamner",
+    "addressRegion": "Maharashtra",
+    "postalCode": "422605",
+    "addressCountry": "IN"
+  },
+  "url": "https://mitgub.com",
+  "sameAs": [
+    "https://twitter.com/mitgub",
+    "https://linkedin.com/company/mitgub",
+    "https://instagram.com/mitgub"
+  ],
+  "areaServed": ["US", "UK", "CA"],
+  "serviceType": "Web Design and Development",
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "3"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Rick Kulkarni"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Mitgub transformed our vision into reality. The animations are smooth and the attention to detail is incredible!"
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Subramaniam"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Our conversion rate increased significantly after launching with Mitgub."
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Nik Patel"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "The best investment we made for our digital transformation. Highly recommend!"
+    }
+  ]
+}
